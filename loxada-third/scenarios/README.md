@@ -39,3 +39,6 @@ All 346 scenario IDs verified unique across ten scenario files. Round 2 is delib
 | Total | 192 | 538 |
 
 All 538 scenario IDs verified unique by reading 15 committed scenario files. Round 3 adds twelve situations per account type and 24 cross-role situations: routine convenience, search/filter semantics, consumption navigation, bulk actions, supplier collaboration, BI grain and comparability, accessibility, high-volume operations, account/context isolation and removal of unnecessary steps. Candidate optimizations remain unconsolidated and unclassified against E/R/N. IDs are unique, but behaviors may overlap. Do not interpret counts as unique features or implementation coverage. CBP.md and BPO.md remain unchanged. No production testing, schema or application changes.
+
+## Consolidation v0.3
+All 538 original scenarios retained and assigned one primary mechanism in [traceability](../consolidation/traceability.md). Read [consolidation index](../consolidation/README.md) for the 17 mechanisms, role-specific workflows and DW/BI design requirements. Further broad exploration is paused; use targeted scenarios for discovered gaps. Prior E/R/N assessment remains historical, not a final implementation verdict. No live testing performed.
