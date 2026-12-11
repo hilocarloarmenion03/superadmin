@@ -27,3 +27,6 @@ Derived from CBP, DBP, finalized BPO v1.0, analytical contract and warehouse int
 3. Derive source evidence contracts and candidate operational entities alongside dimensional facts/grains, dimensions, conformed keys, history and analytical measure dependencies. Continue warehouse and technical controls into architecture.
 4. Review original scenario acceptance and secondary dependencies, resolve design ambiguities and validate actual workload/launch values before relevant acceptance. Produce logical then physical OLTP and dimensional designs, ingestion and query contracts, application architecture, implementation and isolated tests.
 5. Keep production untouched during Third planning. No hosted database provisioning, schema migrations, live payments, production code or deployment changes in this phase.
+
+## Domain-model handoff
+[Domain model v1.0](../domain-model/README.md) derives conceptual entities, ownership, relationships, lifecycle transitions, invariants and operational-to-warehouse evidence from this SRS. Requirements and policy baseline remain governing. Next: detailed logical transactional and dimensional schema design, then physical implementation and verification.
