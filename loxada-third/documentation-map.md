@@ -48,3 +48,6 @@ Example: Author account eligibility is a real Admin/Author responsibility in CBP
 
 ## Cross-layer review checkpoint
 [Architecture Puksaan v1.1](architecture-puksaan/README.md) and its [decisions](architecture-puksaan/decisions.md) control technical clarifications where earlier illustrative examples conflict. Business policies and 94 FR/24 NFR remain normative; actual implementation and runtime validation pending.
+
+## Existing implementation and region feasibility
+[Reuse audit v1.0](reuse-audit/README.md) distinguishes source-based reuse candidates from verified implementation and actual read-only DB inventory from migration execution. [Region plan](reuse-audit/region-migration.md) controls any future authorized legacy move; fresh Third separate.
