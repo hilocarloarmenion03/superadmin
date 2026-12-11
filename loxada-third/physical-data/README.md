@@ -13,3 +13,6 @@ Decisions: PostgreSQL 17 compatible baseline, one new isolated environment with 
 
 ## Backend execution handoff
 [Backend architecture v1.0](../backend-architecture/README.md) specifies transaction protocols, authorization, recoverable operations and BI execution on this physical blueprint. Exact PostgreSQL migrations, routines, runtime grants and isolated tests remain pending. AD16 adds phased final three-year population.
+
+## Cross-layer correction — mandatory before migration
+[Architecture Puksaan decisions](../architecture-puksaan/decisions.md) supersede conflicting starter examples: explicit final quote acceptance is checkout initiation; canonical provider money event independent of line, typed allocations, stock movements/shipment evidence, current grant check and immutable accepted terms vs controlled effective interval. Do not execute retail-starter.sql as final schema. AG01–04 required.
