@@ -21,3 +21,6 @@ Customer OLAP is a functional dimension/ranking capability in authorized commerc
 - Decide physical schema and implementation topology only after evaluating actual providers, security, performance, recovery, retention and cost. Do not require a separate physical cube for each role.
 - Translate original 538 scenarios, G01–G24, 13 prior BI fixtures and 7 new analytical/pricing fixtures into acceptance tests; validate secondary dependencies during detailed design and QA.
 - Launch gates: actual contract and pricing values, approval/delegation and qualified independent reviewer coverage, consumer terms/privacy/rights/accounting validation, actual integrations and recovery/refresh targets. No production writes, new DB, schema, code or deployments in this planning pass. No live software tests.
+
+## Subsequent warehouse-specific scenario exploration
+[Warehouse scenario lab](../warehouse-scenarios/README.md) adds 100 synthetic cases and expected analytical outcomes. Use for temporal, fact/dimension, lineage and ETL architecture. No change to selected commercial baseline. Cross-midnight engagement convention is proposed for validation. Prior BPO scenarios and acceptance fixtures remain intact.
