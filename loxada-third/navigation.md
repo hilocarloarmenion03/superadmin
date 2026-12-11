@@ -57,3 +57,6 @@ Read [infrastructure](infrastructure/README.md): verified four existing DB inven
 
 ## Current checkpoint — Technology Stack Selection v1.0
 Read [technology stack](technology-stack/README.md). User confirmed zero incremental software/cloud costs and Singapore where possible. 23 selected components, 10 free-tier constraints, 12 acceptance gates; new isolated free Singapore DB if available and Vercel sin1, full local fallback. No paid R2/Stream/worker or plan upgrade; no quota circumvention. Next comprehensive cross-layer Puksaan and reuse audit, then isolated implementation. No production or resource changes.
+
+## Current checkpoint — Comprehensive Architecture What–Why Puksaan v1.1
+Read [cross-layer review](architecture-puksaan/README.md), then [controlling decisions](architecture-puksaan/decisions.md). 26 findings (19 P0, 7 P1), 11 acceptance gates, six passed synthetic reasoning checks, no runtime tests. Corrections cover scoped identity, classroom boundary, checkout timing, money grain, stock/rights/renewals, report revision, event capture, frontend scope and zero-cost execution. Next read-only actual prior repo reuse audit and isolated implementation; no bulk population or production changes.
