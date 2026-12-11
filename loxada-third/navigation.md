@@ -18,3 +18,6 @@ This is a clean Next.js/Tailwind/Supabase Auth starter code branch. Its starter 
 
 ## Current checkpoint — finalized logical BPO v1.0
 Start with [finalization/README.md](finalization/README.md), then [policies](finalization/policies.md), [analytical contract](finalization/analytics-contract.md) and [validation](finalization/validation.md). Earlier v0.3/v0.4 stage descriptions are historical. Next phase is operational + dimensional data architecture, not further broad exploration. Actual launch values, policy compliance, provider/staffing configuration, schema and QA remain pending. Keep production untouched.
+
+## Data warehouse scenario exploration
+Read [warehouse scenario lab](warehouse-scenarios/README.md) before transactional/dimensional schema design. 100 historical-data cases across all four systems and cross-system integration; price changes, cancellations, adjustments, SCD, source events, fact grain, time roles, ETL and correct OLAP outcomes. BPO v1.0 remains controlling; the lab supplements architecture requirements. No production changes.
