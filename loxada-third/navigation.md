@@ -69,3 +69,6 @@ User directed independent clean-room code, no copying previous implementations. 
 
 ## Current checkpoint — clean-room MangaLightNovel v3
 New [MangaLightNovel repository](https://github.com/lozadatech01/mangalightnovelv3) main cleaned (a9e369597d1505020037aa0e9a126c6975df3c16); separate mangalightnovelv3DB Singapore verified. HQ and MangaLightNovel foundation clean; Anime and Merchandise pending. No business implementation, schema/data or legacy import. Maintain clean-room and zero-cost constraint; resolve four-DB architecture before business implementation.
+
+## Current checkpoint — clean-room Anime v3
+New [Anime repository](https://github.com/hebratech01/animev3) main cleaned (da3d494afa08bafc5dc4dd0eb790f947db46edb1); separate animev3DB Singapore verified. HQ, MangaLightNovel and Anime foundations clean; Merchandise pending. No business implementation, schema/data or legacy import. Maintain clean-room and zero-cost constraint; resolve four-DB architecture before business implementation.
