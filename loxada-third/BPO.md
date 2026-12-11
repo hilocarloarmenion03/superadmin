@@ -115,3 +115,6 @@ See [review index](puksaan/README.md). All 17 mechanisms and 14 account workflow
 
 ## Finalized logical BPO v1.0 — 2026-12-11
 [Finalization index](finalization/README.md) is the controlling initial-release logical baseline. P01–P13 design defaults and launch gates are in [policies](finalization/policies.md); customer-level OLAP, configurable effective price/plan versions, metric definitions and BI acceptance requirements are in [analytical contract](finalization/analytics-contract.md) and policies; all 24 identified gaps reviewed in [validation](finalization/validation.md). Earlier proposals remain historical and are subordinate to these rules. No actual commercial prices or integration capabilities assumed. Next: operational and dimensional data architecture, then implementation and actual QA.
+
+## Digital process optimization scope
+BPO optimizes both CBP and [digital processes](DBP.md). Existing M01–M17 apply; see [digital scenarios](digital-processes/scenarios.md) for targeted acceptance cases. No mandatory separate module for every process. Integrity controls, BI metric requirements and governing policies have distinct references in [documentation map](documentation-map.md).
