@@ -30,3 +30,6 @@ The [research and consolidated warehouse controls](../warehouse-scenarios/consol
 
 ## Digital business processes supplement
 [DBP](../DBP.md) clarifies 20 digital lifecycle processes and [32 targeted cases](../digital-processes/scenarios.md), linked to M01–M17 and C01–C12. [Documentation map](../documentation-map.md) distinguishes core business, digital processes, optimization, BI, integrity and policies. BPO v1.0 commercial rules unchanged. Proposed privileged staff MFA and detailed identity/privacy launch controls require architecture and compliance validation.
+
+## Requirements handoff
+[SRS v1.0](../requirements/README.md) translates this BPO, DBP and integrity/BI contracts into 94 functional and 24 nonfunctional requirements. This is the current requirements baseline before domain modeling; original commercial policies unchanged. No implementation tests or production changes.
