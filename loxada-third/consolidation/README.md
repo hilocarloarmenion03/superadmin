@@ -16,3 +16,6 @@
 
 ## Subsequent review
 [Comprehensive BPO Puksaan v0.4](../puksaan/README.md) is the current controlling refinement. All mechanisms and roles reviewed; DW/OLAP/analytics strengthened, all 538 scenario references verified structurally, targeted acceptance gates added. Remaining policy and semantic/secondary review before BPO finalization. Prior status above retained as historical consolidation checkpoint.
+
+## Finalized baseline
+See [logical BPO v1.0](../finalization/README.md) for controlling policy and analytical definitions, customer-level OLAP, pricing versions and gap walkthrough. This consolidation is retained as the source of mechanism and role traceability.
