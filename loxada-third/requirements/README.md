@@ -30,3 +30,6 @@ Derived from CBP, DBP, finalized BPO v1.0, analytical contract and warehouse int
 
 ## Domain-model handoff
 [Domain model v1.0](../domain-model/README.md) derives conceptual entities, ownership, relationships, lifecycle transitions, invariants and operational-to-warehouse evidence from this SRS. Requirements and policy baseline remain governing. Next: detailed logical transactional and dimensional schema design, then physical implementation and verification.
+
+## Academic evidence supplement
+[Course alignment](../academic-scope.md) maps all 10 CLOs and project instructions to AC01–AC11 proposed acceptance evidence. Existing 94 FR and 24 NFR remain product requirements. Include explicit dimensional schema comparison, executable SQL/ETL, cube and connected BI tool demonstration, dataset provenance, scorecards and actual insights in project acceptance. Teacher-specific grading/tool requirements unverified.
