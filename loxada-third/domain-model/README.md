@@ -78,3 +78,6 @@ flowchart LR
 
 ## Academic data architecture handoff
 Read [academic-scope.md](../academic-scope.md) before designing schemas. Prioritize real star models, meaningful snowflake design/comparison, conformed fact constellation/bus matrix, SQL/ETL, functional cube and dashboard evidence, and a reproducible cross-layer demo. Do not add unnecessary production features merely to represent each syllabus topic.
+
+## Data architecture handoff completed at logical level
+[Data architecture v1.0](../data-architecture/README.md) derives normalized operational relation families and dimensional grains, conformed dimensions, ETL mappings and OLAP contracts from this domain model. Actual physical schema/engine/permissions and full implementation remain pending.
