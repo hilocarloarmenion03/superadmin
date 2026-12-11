@@ -36,3 +36,6 @@ Derived from CBP, DBP, finalized BPO v1.0, analytical contract and warehouse int
 
 ## Permanent user-directed supplement: authentic data and clean UI
 [U01 and AD01–15](../physical-data/authenticity.md) apply to all FR/NFR and role workflows. No developer/demo/academic notes in ordinary UI; retain legitimate actionable state and required notices. Generate coherent realistic fictional histories through valid operational commands and relationships, not arbitrary isolated facts or charts. Isolate from public commerce and actual external effects; document provenance separately. Existing 118 requirements count unchanged; supplement adds acceptance gates.
+
+## Backend handoff
+[Backend architecture v1.0](../backend-architecture/README.md) maps functional behavior to business command/query families and all 24 NFRs to enforcement and test design. U01 and AD01–16 remain applicable; final three-year population after validated system. No runtime tests or code changes.
