@@ -24,3 +24,6 @@ Frontend/interaction architecture driven by role journeys and query/command DTOs
 
 ## Frontend handoff completed at design level
 [Frontend architecture v1.0](../frontend-architecture/README.md) derives task-specific navigation, query/command state, exact loading layouts, responsive interaction, media and BI from backend contracts. Framework, actual UI and runtime tests pending. Next: infrastructure/deployment architecture and cross-layer review.
+
+## Infrastructure handoff
+[Infrastructure architecture v1.0](../infrastructure/README.md) establishes candidate execution, worker, database/connection and analytical isolation, provider adapter boundaries, deployment and recovery contracts. Exact stack and actual runtime validation pending.
