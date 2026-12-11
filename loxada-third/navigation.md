@@ -48,3 +48,6 @@ User confirmed final population of three years of authentic coherent fictional b
 
 ## Current checkpoint — comprehensive backend architecture v1.0
 Start [backend architecture](backend-architecture/README.md): 12 modules, 40 command families, 20 API capability groups, 18 transaction protocols, 16 job families, 10 analytical operators and 12 verification gates. Explicit current authorization, recoverable events/worker, query and BI contracts, U01/AD16, Puksaan. Next: frontend interaction architecture, infrastructure/stack/reuse review and isolated vertical implementation. No runtime/code/database/deployment changes.
+
+## Current checkpoint — comprehensive frontend architecture v1.0
+Read [frontend architecture](frontend-architecture/README.md). Researched performance/loading, naming/IA, ecommerce filters, task workflows, accessibility and BI. 14 role navigation and journey proposals, 12 UX patterns, 18 component contracts, 18 frontend verification gates; all 94 FR/24 NFR referenced at family level. Destination-matching skeletons, actual route readiness and Core Web Vitals, proposed local budgets, one primary workspace, distinct site designs, U01 and AD16. Next: infrastructure/deployment and stack/reuse review, cross-layer Puksaan, isolated implementation. No actual UI, data or deployment changes.
