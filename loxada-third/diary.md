@@ -15,3 +15,8 @@
 - User requested more scenarios before consolidation. Added 160 cases: HQ 20, MangaLightNovel 40, Anime 40, Merchandise 40, enterprise 20; ten additional cases per account type plus twenty cross-role cases. Total 346 unique scenario IDs verified by reading all ten case files.
 - Explored routine discovery/consumption, bulk work, supplier term changes, data quality, physical operations, BI comparability, account recovery, delivery/financial edge cases and cross-role continuity. Each case records candidate BPO and observable acceptance condition. Round 2 deliberately not consolidated or classified E/R/N. Existing CBP and BPO v0.2 remain unchanged; see scenario index for latest exploration.
 - Continue scenario discovery before consolidation. No code/schema/production changes or live QA.
+
+## 2026-12-11 — Scenario exploration round 3
+- Added 192 scenarios: Headquarters 24, MangaLightNovel 48, Anime 48, Merchandise 48, enterprise 24. Twelve new situations per account type plus 24 shared/handoff cases. Total 538 unique IDs across 15 files verified from GitHub.
+- Focused on routine convenience, search/filter semantics, chapter/episode navigation, context preservation, accessibility, high-volume work, supplier collaboration, analytical questions, safe bulk operations and removal of redundant manual work. Each row includes candidate BPO and an observable acceptance condition.
+- User requested exploration before consolidation. Round 3 remains unclassified/unconsolidated; CBP and BPO baseline unchanged. Continue exploring as directed, then consolidate overlapping behaviors and resolve applicable policies before architecture. No live tests or code/database changes.
