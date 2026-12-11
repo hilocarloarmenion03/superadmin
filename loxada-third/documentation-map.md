@@ -12,7 +12,7 @@ Purpose: prevent CBP and BPO becoming catch-all files. Categories overlap by tra
 | System integrity and quality | What invariants, safeguards, recovery and nonfunctional constraints must hold? | [Warehouse and integrity controls](warehouse-scenarios/consolidation.md), [research](warehouse-scenarios/research.md) |
 | Acceptance and scenarios | What outcomes must be tested? | [538 BPO cases](scenarios/README.md), [24 gates and BI fixtures](finalization/validation.md), [160 warehouse and failure cases](warehouse-scenarios/README.md), [32 digital cases](digital-processes/scenarios.md) |
 | Functional and nonfunctional requirements | What behavior and quality must the system provide and how will it be accepted? | [SRS v1.0](requirements/README.md) |
-| Domain modeling | What business identities, relationships, states and invariants underlie requirements? | Next phase |
+| Domain modeling | What business identities, relationships, states and invariants underlie requirements? | [Domain model v1.0](domain-model/README.md) |
 | Operational and dimensional data architecture | What entities, state, grain, keys, history and source mappings implement these contracts? | Next stage; not yet designed |
 | Application and infrastructure architecture | How are services, APIs, UI, identity, storage, integrations and operational controls implemented? | Later stage; provider selection and actual schema pending |
 | Progress and decisions | What changed, why, what is next? | [Navigation](navigation.md), [diary](diary.md), [decisions](decisions.md) |
@@ -21,3 +21,6 @@ Example: Author account eligibility is a real Admin/Author responsibility in CBP
 
 ## Requirements baseline
 [Requirements/SRS v1.0](requirements/README.md) is the canonical functional and nonfunctional behavior specification, distinct from business process documents and future architecture. 94 FR, 24 NFR, measurable target register and source/role crosswalk. Next: domain modeling, then operational and dimensional data architecture. Policies and metric contract remain controlling.
+
+## Domain model checkpoint
+[Domain model v1.0](domain-model/README.md) is the canonical logical business identity, relationship, lifecycle, invariant, authority and source evidence model. Physical database and application architecture remain pending.
