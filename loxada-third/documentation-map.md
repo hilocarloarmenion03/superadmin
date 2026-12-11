@@ -42,3 +42,6 @@ Example: Author account eligibility is a real Admin/Author responsibility in CBP
 
 ## Infrastructure checkpoint
 [Infrastructure architecture v1.0](infrastructure/README.md) governs candidate deployment/environment topology, regional placement, runtime/network/worker/storage/security, CI/CD, capacity, recovery and costs. Actual stack/provider and release validation pending.
+
+## Technology stack checkpoint
+[Technology Stack Selection v1.0](technology-stack/README.md) is controlling for zero-cost/Singapore decisions, selected component families, free-hosted and local execution profiles, and acceptance gates. Earlier paid infrastructure candidates are superseded for Third. Actual package/runtime and provider validation pending.
