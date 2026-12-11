@@ -31,3 +31,6 @@ Choose actual DB/warehouse topology and supported engine, source connectors and 
 
 ## Physical design checkpoint
 [Physical data architecture v1.0](../physical-data/README.md) selects PostgreSQL 17-compatible blueprint and partial retail DDL starter with explicit constraints and security/index strategy. [Authenticity standard](../physical-data/authenticity.md) requires coherent source records and clean UI. No PostgreSQL DDL deployed or verified in runtime; existing 14 SQLite checks separate. Full physical implementation and tests pending.
+
+## Cross-layer dimensional correction v1.1
+[Architecture Puksaan decisions](../architecture-puksaan/decisions.md) add work/edition context DWH-D25 candidate distinct from reading unit; finalize homogeneous F12/F18/F22/F31/F36 grains, provider event vs allocation, original promised interval denominator for earned subscription candidate, and retained report result/data revision. Physical dimension/fact count not fixed. AG07–08 pending.
