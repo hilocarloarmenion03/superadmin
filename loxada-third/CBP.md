@@ -81,3 +81,6 @@ Identity/role/eligibility; department; supplier/customer relationship; works/rig
 
 ## 7. Baseline status
 All 14 roles and principal cycles have first-pass mapping and conceptual Puksaan review. Core responsibilities are sufficiently coherent for BPO baseline; not proof of complete production implementation. Open policies in decisions.md must be resolved before affected workflows/schema are finalized. Update CBP explicitly if BPO uncovers genuine missing responsibilities. Do not equate process groups with navigation tabs.
+
+## Digital-channel supplement
+See [DBP](DBP.md) for the detailed digitally enabled participation, access, support and evidence lifecycle; account management and digital delivery remain legitimate core responsibilities. Do not interpret the documentation distinction as a new business department or remove core streaming/reading fulfillment. [Documentation map](documentation-map.md) clarifies ownership. Commercial policies in finalization/policies.md remain controlling.
