@@ -1,5 +1,5 @@
 # LOXADA Third — Business Process Optimization (BPO)
-v0.1 | 2026-12-11 | Proposed optimization inventory, not final UX or implementation.
+v0.2 | 2026-12-11 | Proposed optimization inventory, not final UX or implementation.
 Every optimization must trace to CBP.md. BPO does not create unjustified new business responsibilities. Refine all 14 role workflows before schema design. What–Why Puksaan applies to every element, interaction, data field, backend action and design choice: why exists, who needs it, what decision/action, right place/time, redundancy, remove/combine/simplify/relocate, actual business justification.
 
 ## 1. Enterprise optimization rules
@@ -90,3 +90,19 @@ Measure manual actions, duplicated input, time to submit/acquire/resume/resolve,
 
 ## 11. Next BPO work
 For each CBP activity define trigger, actor, desired outcome, required inputs, human vs automated action, authority, normal/alternate/recovery paths, contextual interaction, output and measurable acceptance test. Review every feature and design decision with What–Why Puksaan. Maintain traceability to CBP role IDs. No finalized navigation, database tables, API endpoints or tech stack commitments yet. Open policies in decisions.md. Current production code was not audited in this planning conversation.
+
+## 12. Scenario-driven refinement v0.2 (2026-12-11)
+The [scenario lab](scenarios/README.md) supplements this inventory with 186 explicit business situations, all 14 roles, cross-role handoffs and observable acceptance conditions. 69 reinforce existing BPO, 91 refine it, 26 are new candidate scenarios relative to v0.1 (not 26 necessarily distinct features). This is desk simulation, not execution of deployed software. Treat these documents as linked BPO requirements for the next design pass, not optional disconnected feature lists.
+
+Key cross-cutting additions/refinements:
+- Business identity and provenance: detect duplicate works/products and overlapping rights across supplier sources; preserve distinct editions, supplier offers, contractual scope and versions. Normalize verified aliases for discovery. Never merge based solely on similar names.
+- Negotiation/authority: compare pending/committed budget exposure; prevent concurrent commitments exceeding authority; compare proposed changes to approved version, detect concurrent edits and evaluate effective dates for policy changes. Explicitly close infeasible initiatives; no silent changes to accepted terms.
+- Data quality and BI: report freshness, coverage and missing-vs-zero, consistent measurement/period definitions, stable event deduplication and drill to evidence. Distinguish causal evidence and inference; forecasts and revenue attribution carry limitations.
+- Consumption: preserve semantic reading position across font/viewport changes; resolve stale cross-device playback progress; offer deliberate restart vs resume; display actual available tracks and authorized previews. Context-linked content defect reports with minimal necessary data.
+- Acquisition continuity: account-linked pending checkout recovery after browser closure; preserve saved/previously purchased identity but revalidate current offer before reorder; distinguish ownership overlap and bundle scope; price/availability/serviceability revalidation before binding purchase.
+- Supplier efficiency: validate batch import and media mapping, preserve item-level progress, targeted asset replacement, reconcile line-level quantity and accepted/remaining obligations; require authorized substitutions, isolate unmatched receiving; distinguish supplier credit from physical receipt.
+- Technical sustainability: business-journey health rather than homepage-only checks, group root-cause incidents, scoped failed-job replay, controlled backlog recovery, credential rotation and recovery-point reconciliation; no destructive action merely to reduce infrastructure costs.
+- Shared account and transaction safeguards: invitation scoped and single-use, distinct role eligibility (including consumer becoming Author), restrictions retain obligations, concurrent changes detected, out-of-order external events reconciled, no unauthorized cross-role or cross-department exposure. Respect established department-separated customer identity.
+- Closure: separate completed physical/content operation from remaining contractual or financial obligation, actionable exceptions and valid final resolution.
+
+These are proposed design requirements; adopt only when justified by CBP and confirmed policies. Do not add a separate interface or service for every scenario. Next design step: consolidate scenario rows into role/activity workflow specifications, information and acceptance contracts, with Puksaan and unresolved policy gates before physical schemas.
