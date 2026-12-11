@@ -30,3 +30,6 @@ Example: Author account eligibility is a real Admin/Author responsibility in CBP
 
 ## Data architecture checkpoint
 [Data architecture v1.0](data-architecture/README.md) is the logical OLTP and dimensional warehouse specification with ETL, ROLAP and selected SQL proof. Physical database, security enforcement and application/infrastructure choices remain pending. Academic scope governs evidence; SRS and commercial policies unchanged.
+
+## Physical architecture and data authenticity
+[Physical data architecture v1.0](physical-data/README.md) records PostgreSQL physical blueprint, partial DDL and verification gates. [Authenticity and clean UI standard](physical-data/authenticity.md) is the canonical user-directed requirement supplement across all four systems. Do not confuse synthetic classroom provenance with ordinary UI copy; maintain isolation and truthful external context.
