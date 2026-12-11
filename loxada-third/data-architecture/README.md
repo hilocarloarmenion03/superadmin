@@ -28,3 +28,6 @@
 
 ## Next phase: physical architecture and implementation design
 Choose actual DB/warehouse topology and supported engine, source connectors and BI tool after provider/cost/workload assessment (T01–T14). Review logical relational decomposition into exact DDL, data types/nullability, FK and unique/exclusion/check constraints, indexes/partitioning, privacy/RLS and service roles, transactional functions/authorization boundaries, versioned event schemas, migrations and backup/restore. Confirm actual grain, dimensions and source mappings, especially split mixed candidates; validate measure and query contracts and launch configuration. Then implement first vertical slice with real isolated operational and warehouse transactions; prove recovery and reconcile. Continue application/frontend/backend and infrastructure architecture without sacrificing BI. Keep existing production untouched.
+
+## Physical design checkpoint
+[Physical data architecture v1.0](../physical-data/README.md) selects PostgreSQL 17-compatible blueprint and partial retail DDL starter with explicit constraints and security/index strategy. [Authenticity standard](../physical-data/authenticity.md) requires coherent source records and clean UI. No PostgreSQL DDL deployed or verified in runtime; existing 14 SQLite checks separate. Full physical implementation and tests pending.
