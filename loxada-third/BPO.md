@@ -1,6 +1,6 @@
 # LOXADA Third — Business Process Optimization (BPO)
-v0.2 | 2026-12-11 | Proposed optimization inventory, not final UX or implementation.
-Every optimization must trace to CBP.md. BPO does not create unjustified new business responsibilities. Refine all 14 role workflows before schema design. What–Why Puksaan applies to every element, interaction, data field, backend action and design choice: why exists, who needs it, what decision/action, right place/time, redundancy, remove/combine/simplify/relocate, actual business justification.
+v0.3 | 2026-12-11 | Consolidated planning draft and prior optimization inventory, not final UX or implementation.
+**Current design:** Read [consolidation/README.md](consolidation/README.md) for the v0.3 mechanisms, role workflows, BI/OLAP requirements and traceability. The following inventory preserves prior findings; where consolidation refines them, use the v0.3 design and applicable policy gates. Every optimization must trace to CBP.md. BPO does not create unjustified new business responsibilities. Refine all 14 role workflows before schema design. What–Why Puksaan applies to every element, interaction, data field, backend action and design choice: why exists, who needs it, what decision/action, right place/time, redundancy, remove/combine/simplify/relocate, actual business justification.
 
 ## 1. Enterprise optimization rules
 - Automation first for predictable authorized routines; management by exception for human decisions, physical work and failures.
@@ -106,3 +106,6 @@ Key cross-cutting additions/refinements:
 - Closure: separate completed physical/content operation from remaining contractual or financial obligation, actionable exceptions and valid final resolution.
 
 These are proposed design requirements; adopt only when justified by CBP and confirmed policies. Do not add a separate interface or service for every scenario. Next design step: consolidate scenario rows into role/activity workflow specifications, information and acceptance contracts, with Puksaan and unresolved policy gates before physical schemas.
+
+## 13. Consolidation checkpoint v0.3
+All 538 source scenarios from three rounds have been routed into 17 shared mechanisms and all 14 account types have role-specific optimized workflows. See [consolidation](consolidation/README.md). Data Warehousing/BI is the academic subject; core OLAP cube operations and all four analytics types are first-class requirements for relevant roles, supported by accurate operational events and validated analytical facts. See [BI](consolidation/BI.md) for conceptual requirements, not physical schema. The prior priority listing is superseded insofar as it might imply core BI can be postponed or treated as optional. Next: BPO What–Why Puksaan, validate scenario-to-mechanism/secondary workflow coverage and open policy dependencies, then targeted gap scenarios and finalization. No live implementation changes.
