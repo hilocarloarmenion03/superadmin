@@ -24,3 +24,6 @@ Example: Author account eligibility is a real Admin/Author responsibility in CBP
 
 ## Domain model checkpoint
 [Domain model v1.0](domain-model/README.md) is the canonical logical business identity, relationship, lifecycle, invariant, authority and source evidence model. Physical database and application architecture remain pending.
+
+## Academic acceptance scope
+[academic-scope.md](academic-scope.md) records user-supplied course outcomes and proposed academic acceptance evidence separately from core product requirements, policies and architecture. Course concepts do not automatically imply production features. Teacher-specific rubric and prescribed tools remain unverified.
