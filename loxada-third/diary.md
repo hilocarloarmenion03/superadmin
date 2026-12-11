@@ -70,3 +70,7 @@
 
 ## 2026-12-11 — Population timing and next architecture phase
 - User specified three years of authentic data in final phase, minimal authentic testing data permitted with 2022 start. Added AD16; proposed 2022–2024 exact calendar range pending final cutoff confirmation. Keep test fixtures isolated, source-derived analytics and no ordinary UI developer notes. No accounts or data generated. Next backend architecture, infrastructure/runtime validation and complete isolated vertical slice; full physical implementation pending.
+
+## 2026-12-11 — Comprehensive backend architecture v1.0
+- Created backend-architecture/README.md, boundaries.md, commands.md, api-authorization.md, workflows.md, runtime.md, analytics.md, verification.md. 12 modules, 40 command families, 20 API capability groups, 18 transaction protocols, 16 job families, 10 analytical operators, 12 test gates. 94 FR/24 NFR and 12 control crosswalk. Reviewed HTTP RFC 9110, OWASP API risks, PostgreSQL transaction consistency/retry and transactional outbox guidance.
+- Proposed modular monolith, logical command/query separation, typed API and separate worker/analytical budgets, PostgreSQL durable jobs candidate; actual framework/deployment/provider/BI tool pending. U01 and AD16 retained; no new commercial policies, no production code/schema/data/deployment or tests executed. Next frontend architecture and infrastructure/reuse review, isolated physical implementation.
