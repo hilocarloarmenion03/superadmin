@@ -77,8 +77,8 @@ Scoped supplier views use same validated measure definitions and filters; not se
 Required operations:
 | Operation | Example | Acceptance |
 |---|---|---|
-| Slice | November 2026 views for one anime title (fix month and title as desired) | Period and title respected, qualifying view definition visible |
-| Dice | Anime titles A/B, selected genres and Nov–Dec, licensed/released eligible scope | All selected criteria combine consistently; multidimensional subset correct |
+| Slice | Fix the Time dimension to November 2026; examine views by title/episode | One dimension fixed to a value; qualifying view definition visible |
+| Dice | Select anime title A and November 2026, or titles A/B, selected genres and Nov–Dec | All selected criteria combine consistently; multidimensional subset correct |
 | Drill-down | Year -> quarter -> month -> day; title -> season -> episode | Scope retained, child measures reconcile where additive; distinct measures recalculated |
 | Roll-up | Day -> month -> quarter -> year or episode -> title | Aggregation appropriate to measure and hierarchy; no sum of distinct viewers/balances |
 | Pivot | Rows = title, columns = month; swap orientation or change dimensions | Same filtered dataset, totals remain correct for selected measure |
@@ -87,7 +87,7 @@ Required operations:
 | Export | Export filtered cube/report | Same scope, measure definitions, timestamp and authorization; accessible table and correct formatting |
 
 Illustrative acceptance dataset for Anime (fictional test fixture, not actual Loxada data):
-November: episode 1 has viewers U1,U2,U3 (4 qualifying views, 45 watch minutes); episode 2 has U1,U3 (3 views, 35 minutes). Title total = 7 qualifying views, 80 watch minutes, 3 unique viewers (NOT 5). December: episode 1 has U2,U4 (2 views, 20 minutes). Slice title + November -> 7 views; drill episode -> 4 and 3; roll-up -> 7; distinct title viewers -> 3; pivot episodes x months -> values unchanged; filter November and episode 2 -> 3 views/2 distinct viewers; export matches. Actual qualifying-view rule still P12, not asserted by fixture.
+November: episode 1 has viewers U1,U2,U3 (4 qualifying views, 45 watch minutes); episode 2 has U1,U3 (3 views, 35 minutes). Title total = 7 qualifying views, 80 watch minutes, 3 unique viewers (NOT 5). December: episode 1 has U2,U4 (2 views, 20 minutes). Slice November, then select title (a combined selection/dice) -> 7 views; drill episode -> 4 and 3; roll-up -> 7; distinct title viewers -> 3; pivot episodes x months -> values unchanged; filter November and episode 2 -> 3 views/2 distinct viewers; export matches. Actual qualifying-view rule still P12, not asserted by fixture.
 
 ## 6. Measure semantics and proposed metric glossary
 | Measure | Proposed definition/aggregation | Decision |
