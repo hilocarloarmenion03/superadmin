@@ -14,7 +14,7 @@ Purpose: prevent CBP and BPO becoming catch-all files. Categories overlap by tra
 | Functional and nonfunctional requirements | What behavior and quality must the system provide and how will it be accepted? | [SRS v1.0](requirements/README.md) |
 | Domain modeling | What business identities, relationships, states and invariants underlie requirements? | [Domain model v1.0](domain-model/README.md) |
 | Operational and dimensional data architecture | What entities, state, grain, keys, history and source mappings implement these contracts? | [Logical data architecture v1.0](data-architecture/README.md); physical design pending |
-| Application and infrastructure architecture | How are services, APIs, UI, identity, storage, integrations and operational controls implemented? | Later stage; provider selection and actual schema pending |
+| Application and infrastructure architecture | How are services, APIs, UI, identity, storage, integrations and operational controls implemented? | [Backend v1.0](backend-architecture/README.md); frontend/infrastructure pending |
 | Progress and decisions | What changed, why, what is next? | [Navigation](navigation.md), [diary](diary.md), [decisions](decisions.md) |
 
 Example: Author account eligibility is a real Admin/Author responsibility in CBP; self-registration, verification and application lifecycle in DBP; draft reuse and automatic eligible activation in BPO; role checks and idempotency in controls; signup and eligibility measures in BI. Do not duplicate separate authoritative implementations or create five separate modules. Digital subscription and streaming remain core value delivery, with digital lifecycle cross-references. Technical maintenance remains HQ-TA business responsibility; retry algorithms and infrastructure design belong in controls/architecture. Policies v1.0 remain controlling; DBP adds lifecycle clarification and proposed privileged MFA, not a new commercial model. User did not specify a taxonomy name; DBP is selected as project-specific terminology. No live tests or changes.
@@ -33,3 +33,6 @@ Example: Author account eligibility is a real Admin/Author responsibility in CBP
 
 ## Physical architecture and data authenticity
 [Physical data architecture v1.0](physical-data/README.md) records PostgreSQL physical blueprint, partial DDL and verification gates. [Authenticity and clean UI standard](physical-data/authenticity.md) is the canonical user-directed requirement supplement across all four systems. Do not confuse synthetic classroom provenance with ordinary UI copy; maintain isolation and truthful external context.
+
+## Backend architecture checkpoint
+[Backend architecture v1.0](backend-architecture/README.md) governs application execution, modules, typed API/authorization, transactions, runtime jobs/events, integrations, BI query and test design. Frontend and infrastructure remain pending. No implemented runtime inferred.
