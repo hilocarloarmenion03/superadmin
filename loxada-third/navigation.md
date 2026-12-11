@@ -60,3 +60,6 @@ Read [technology stack](technology-stack/README.md). User confirmed zero increme
 
 ## Current checkpoint — Comprehensive Architecture What–Why Puksaan v1.1
 Read [cross-layer review](architecture-puksaan/README.md), then [controlling decisions](architecture-puksaan/decisions.md). 26 findings (19 P0, 7 P1), 11 acceptance gates, six passed synthetic reasoning checks, no runtime tests. Corrections cover scoped identity, classroom boundary, checkout timing, money grain, stock/rights/renewals, report revision, event capture, frontend scope and zero-cost execution. Next read-only actual prior repo reuse audit and isolated implementation; no bulk population or production changes.
+
+## Current checkpoint — Existing Implementation and Reuse Audit v1.0
+[Reuse audit and Singapore migration plan](reuse-audit/README.md): four legacy main trees and Third starter inspected, 30 reuse decisions, 8 region gates. All four existing Supabase orgs Free and databases US East; aggregate 101.23 MB, 70 auth accounts, 38 object records, 16 active cron jobs. Recommend fresh isolated Third Singapore DB first if free slot verified; legacy migration separately authorized, no in-place region switch. Next isolated runtime setup and actual vertical implementation. No production changes.
