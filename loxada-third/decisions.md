@@ -37,3 +37,6 @@
 | P13 | Operations | Backup/recovery objectives, provider capabilities, security and service continuity |
 
 No invented numeric thresholds, supplier rates, prices or contractual terms. Resolve before implementing affected processes, not necessarily before unrelated planning.
+
+## Puksaan v0.4 refinements (proposed until finalization)
+See [review](puksaan/README.md) and [policy gates](puksaan/gaps.md). Supplier catalogs and advanced convenience features are conditional, standing authorization replaces redundant approval, accepted information is reused, and distinct facts/obligations are preserved. All five Admin roles require genuine OLAP and four analytics types, with scoped supplier measures. P10 must establish independent reviewer availability/escalation; P12 must establish qualifying engagement events, grain/aggregation, historical scope, dimensions, coverage, reconciliation, forecast evaluation and metric ownership. No open commercial policies silently adopted.
