@@ -13,7 +13,7 @@ Purpose: prevent CBP and BPO becoming catch-all files. Categories overlap by tra
 | Acceptance and scenarios | What outcomes must be tested? | [538 BPO cases](scenarios/README.md), [24 gates and BI fixtures](finalization/validation.md), [160 warehouse and failure cases](warehouse-scenarios/README.md), [32 digital cases](digital-processes/scenarios.md) |
 | Functional and nonfunctional requirements | What behavior and quality must the system provide and how will it be accepted? | [SRS v1.0](requirements/README.md) |
 | Domain modeling | What business identities, relationships, states and invariants underlie requirements? | [Domain model v1.0](domain-model/README.md) |
-| Operational and dimensional data architecture | What entities, state, grain, keys, history and source mappings implement these contracts? | Next stage; not yet designed |
+| Operational and dimensional data architecture | What entities, state, grain, keys, history and source mappings implement these contracts? | [Logical data architecture v1.0](data-architecture/README.md); physical design pending |
 | Application and infrastructure architecture | How are services, APIs, UI, identity, storage, integrations and operational controls implemented? | Later stage; provider selection and actual schema pending |
 | Progress and decisions | What changed, why, what is next? | [Navigation](navigation.md), [diary](diary.md), [decisions](decisions.md) |
 
@@ -27,3 +27,6 @@ Example: Author account eligibility is a real Admin/Author responsibility in CBP
 
 ## Academic acceptance scope
 [academic-scope.md](academic-scope.md) records user-supplied course outcomes and proposed academic acceptance evidence separately from core product requirements, policies and architecture. Course concepts do not automatically imply production features. Teacher-specific rubric and prescribed tools remain unverified.
+
+## Data architecture checkpoint
+[Data architecture v1.0](data-architecture/README.md) is the logical OLTP and dimensional warehouse specification with ETL, ROLAP and selected SQL proof. Physical database, security enforcement and application/infrastructure choices remain pending. Academic scope governs evidence; SRS and commercial policies unchanged.
