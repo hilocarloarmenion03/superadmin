@@ -33,3 +33,6 @@ Derived from CBP, DBP, finalized BPO v1.0, analytical contract and warehouse int
 
 ## Academic evidence supplement
 [Course alignment](../academic-scope.md) maps all 10 CLOs and project instructions to AC01–AC11 proposed acceptance evidence. Existing 94 FR and 24 NFR remain product requirements. Include explicit dimensional schema comparison, executable SQL/ETL, cube and connected BI tool demonstration, dataset provenance, scorecards and actual insights in project acceptance. Teacher-specific grading/tool requirements unverified.
+
+## Permanent user-directed supplement: authentic data and clean UI
+[U01 and AD01–15](../physical-data/authenticity.md) apply to all FR/NFR and role workflows. No developer/demo/academic notes in ordinary UI; retain legitimate actionable state and required notices. Generate coherent realistic fictional histories through valid operational commands and relationships, not arbitrary isolated facts or charts. Isolate from public commerce and actual external effects; document provenance separately. Existing 118 requirements count unchanged; supplement adds acceptance gates.
