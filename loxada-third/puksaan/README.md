@@ -16,3 +16,6 @@ All 17 logical mechanisms retain a valid business purpose; no new roles required
 - 24 additional composite acceptance gates and 13 analytical validation fixtures specified, not executed. Kept separate from original 538 count.
 - All 14 roles and 17 mechanisms reviewed at logical process level; no actual UI fields/screens exist in this design for individual visual audit yet.
 - Open policy register P01–P13 remains. P10 independent-review staffing, P12 analytical definitions, and commercial access/inventory/finance policies need resolution before affected designs are final. Next: targeted policy resolution and remaining semantic/secondary scenario review, then BPO finalization and logical/physical operational + dimensional modeling. No application code, production data, deployments or database changes.
+
+## Subsequent finalization
+[Logical BPO v1.0](../finalization/README.md) resolves design-policy defaults and reviews all 24 composite gates. Customer ranking and price configuration are explicitly addressed. Actual launch configuration and implementation validation remain outstanding; earlier open policy status is historical.
