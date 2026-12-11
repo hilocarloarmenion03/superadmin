@@ -10,3 +10,8 @@
 - Simulated 186 business cases: HQ 24, MangaLightNovel 48, Anime 46, Merchandise 48, enterprise handoffs 20. All 14 account types covered; 69 existing BPO cases, 91 refinements, 26 new candidates. Counts verified from committed rows, not implementation test results.
 - Added scenarios/README.md and five case files; updated BPO.md with consolidated findings. CBP baseline unchanged; no new role or supplier internal management. No production site testing or code/database changes.
 - Next: derive detailed role/activity workflow specifications from scenarios, consolidate repeated mechanisms, resolve relevant open policy decisions, verify CBP traceability, then architecture planning. Read scenario lab before continuing.
+
+## 2026-12-11 — Scenario exploration round 2
+- User requested more scenarios before consolidation. Added 160 cases: HQ 20, MangaLightNovel 40, Anime 40, Merchandise 40, enterprise 20; ten additional cases per account type plus twenty cross-role cases. Total 346 unique scenario IDs verified by reading all ten case files.
+- Explored routine discovery/consumption, bulk work, supplier term changes, data quality, physical operations, BI comparability, account recovery, delivery/financial edge cases and cross-role continuity. Each case records candidate BPO and observable acceptance condition. Round 2 deliberately not consolidated or classified E/R/N. Existing CBP and BPO v0.2 remain unchanged; see scenario index for latest exploration.
+- Continue scenario discovery before consolidation. No code/schema/production changes or live QA.
