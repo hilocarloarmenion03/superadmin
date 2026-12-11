@@ -27,3 +27,6 @@ Frontend/interaction architecture driven by role journeys and query/command DTOs
 
 ## Infrastructure handoff
 [Infrastructure architecture v1.0](../infrastructure/README.md) establishes candidate execution, worker, database/connection and analytical isolation, provider adapter boundaries, deployment and recovery contracts. Exact stack and actual runtime validation pending.
+
+## Cross-layer clarification v1.1
+[Architecture Puksaan decisions](../architecture-puksaan/decisions.md) resolve checkout timing, money-event/allocation grain, finite hold with unknown payment, local budget authority, current grant checks, earned allocation, consumer disposition and report revision. These supersede conflicting illustrative protocol wording; actual implementation and tests pending.
