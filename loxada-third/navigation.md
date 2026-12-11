@@ -54,3 +54,6 @@ Read [frontend architecture](frontend-architecture/README.md). Researched perfor
 
 ## Current checkpoint — Infrastructure and Deployment Architecture v1.0
 Read [infrastructure](infrastructure/README.md): verified four existing DB inventories (all US East, PG17.11), isolated topology and Singapore candidate, 18 infrastructure contracts, CI/CD, workers/media/security/backup/capacity/cost, 15 verification gates and all 24 NFRs. No provider plan selected or resources provisioned. Next technology stack selection and cross-layer Puksaan, repo reuse assessment and isolated vertical implementation. No production changes.
+
+## Current checkpoint — Technology Stack Selection v1.0
+Read [technology stack](technology-stack/README.md). User confirmed zero incremental software/cloud costs and Singapore where possible. 23 selected components, 10 free-tier constraints, 12 acceptance gates; new isolated free Singapore DB if available and Vercel sin1, full local fallback. No paid R2/Stream/worker or plan upgrade; no quota circumvention. Next comprehensive cross-layer Puksaan and reuse audit, then isolated implementation. No production or resource changes.
