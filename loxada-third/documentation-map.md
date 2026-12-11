@@ -39,3 +39,6 @@ Example: Author account eligibility is a real Admin/Author responsibility in CBP
 
 ## Frontend architecture checkpoint
 [Frontend architecture v1.0](frontend-architecture/README.md) governs role-based IA/naming, task workflows, loading/rendering and performance targets, state and accessibility, media and BI interaction and test gates. Research sources recorded. Infrastructure/deployment/stack and actual visual implementation pending.
+
+## Infrastructure checkpoint
+[Infrastructure architecture v1.0](infrastructure/README.md) governs candidate deployment/environment topology, regional placement, runtime/network/worker/storage/security, CI/CD, capacity, recovery and costs. Actual stack/provider and release validation pending.
