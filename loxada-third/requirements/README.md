@@ -39,3 +39,6 @@ Derived from CBP, DBP, finalized BPO v1.0, analytical contract and warehouse int
 
 ## Backend handoff
 [Backend architecture v1.0](../backend-architecture/README.md) maps functional behavior to business command/query families and all 24 NFRs to enforcement and test design. U01 and AD01–16 remain applicable; final three-year population after validated system. No runtime tests or code changes.
+
+## Frontend handoff
+[Frontend architecture v1.0](../frontend-architecture/README.md) maps FR/NFR families into role-specific journeys and component, performance, naming and verification contracts. U01/AD01–16 remain mandatory. Design coverage only, no actual user or browser tests yet.
