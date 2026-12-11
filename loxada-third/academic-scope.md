@@ -76,3 +76,6 @@ Prioritize a complete reproducible vertical DW/BI slice early, then expand to fu
 
 ## Data architecture checkpoint
 [Data architecture v1.0](data-architecture/README.md) specifies logical OLTP/warehouse, star/snowflake/galaxy ERDs, SQL/ETL and ROLAP contracts. [Isolated SQL proof](data-architecture/validation.md) has 14 observed synthetic checks; actual full dataset, operational source capture, warehouse pipeline, interactive cube/dashboard and connected BI tool, evaluated predictions and insights remain required academic deliverables. No grading/tool approval inferred.
+
+## Authentic academic dataset and UI
+User requires authentic-looking coherent fictional business data and no developer/demo notes in ordinary UI. See [U01 and AD01–15](physical-data/authenticity.md). Generate source histories via valid operations, validate every required relationship, derive warehouse by ETL, preserve synthetic provenance in academic documentation/briefing and restricted metadata, isolate from public commerce and real external effects. Actual dataset not yet generated.
