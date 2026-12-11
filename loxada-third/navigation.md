@@ -30,3 +30,6 @@ Read [documentation map](documentation-map.md) for classification and authority.
 
 ## Current checkpoint — SRS v1.0
 Start with [Requirements](requirements/README.md). Consolidated 94 functional requirements (28 shared, 42 role/physical, 24 BI) and 24 nonfunctional requirements, 14 measurable target areas, and crosswalk to all 17 mechanisms, 20 digital processes, 12 integrity controls and 14 roles. Existing scenario libraries remain acceptance inputs. This is a logical requirements baseline, not implementation or executed tests. Next: domain modeling (entities, identities, relationships, state machines, authority, invariants and evidence contracts), then parallel OLTP/dimensional architecture. Actual provider/workload/launch configuration remains pending. Keep production untouched.
+
+## Current checkpoint — domain model v1.0
+Start with [domain model](domain-model/README.md). 12 logical domains, 65 concept groups/cardinalities, 30 lifecycle families, 25 invariants, all 14 role authority scopes, 20 operational-to-warehouse evidence families. SRS and policy baseline remain controlling. Next: parallel logical OLTP and dimensional data architecture, field-level source mappings and test design. No physical schema/provider choice or production changes.
