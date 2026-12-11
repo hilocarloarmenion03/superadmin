@@ -45,3 +45,6 @@ Read [physical data architecture](physical-data/README.md), especially [authenti
 
 ## Next checkpoint — backend architecture and phased population
 User confirmed final population of three years of authentic coherent fictional business activity; minimal authentic test data earlier, permitted start in 2022. See AD16 in [authenticity](physical-data/authenticity.md). Proposed 2022–2024 period remains subject to final demonstration cutoff. Next design backend/application architecture (domain modules, authority, command/query contracts, transactions, workers, integrations, media, error/recovery and analytical query boundaries); review infrastructure and isolated runtime, then implement a complete retail-to-warehouse vertical slice before full expansion. No bulk data generation until final phase; no production changes.
+
+## Current checkpoint — comprehensive backend architecture v1.0
+Start [backend architecture](backend-architecture/README.md): 12 modules, 40 command families, 20 API capability groups, 18 transaction protocols, 16 job families, 10 analytical operators and 12 verification gates. Explicit current authorization, recoverable events/worker, query and BI contracts, U01/AD16, Puksaan. Next: frontend interaction architecture, infrastructure/stack/reuse review and isolated vertical implementation. No runtime/code/database/deployment changes.
