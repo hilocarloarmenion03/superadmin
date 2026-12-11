@@ -10,3 +10,6 @@ Next: comprehensive cross-layer What–Why Puksaan and actual prior repository r
 
 ## Cross-layer review v1.1
 [Architecture Puksaan](../architecture-puksaan/README.md) confirms hard zero incremental cost, Singapore if free, one isolated initial transactional authority and four application compositions, local full profile if hosted limits block, no metered add-ons. Actual eligibility, independent credential scope, runtime/lockfile and scheduler/restore verification remain gates. Next read-only reuse audit.
+
+## Legacy reuse and region handoff
+[Reuse audit](../reuse-audit/README.md) records actual old source candidates and confirmed Free/US East DB inventory. New isolated Third Singapore preferred; no blind reuse of legacy migrations, no assumption of free slot, no legacy cutover. See region gates. Actual clean builds and isolation remain pending.
