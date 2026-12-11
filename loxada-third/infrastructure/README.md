@@ -16,3 +16,6 @@
 
 ## Next checkpoint
 Technology Stack Selection and comprehensive cross-layer What–Why Puksaan: inspect actual repo/build/dependency and integration capabilities, compare reusable code only when justified, select exact supported runtimes/versions, approved environment and budget. Resolve numeric NFR targets and verify actual provider access, quotas/plan, regions, media and BI connector. Build and test isolated PostgreSQL vertical slice, all role flows and actual academic DW/BI evidence. Existing production remains untouched. No provisioning or purchase authorized in this planning pass.
+
+## Controlling cost and region decision
+[Technology Stack Selection v1.0](../technology-stack/README.md) implements the user's hard zero-cost constraint and Singapore preference. Paid candidates here are superseded for Third; free-hosted profile conditional on verified quotas/terms, full local fallback. No existing production migration or paid resources authorized. Previous production SLA and cost estimates are not commitments.
