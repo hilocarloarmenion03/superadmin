@@ -116,3 +116,12 @@
 
 ## Modeling cautions
 Do not create tables for every concept blindly. Work/edition/installment, product/SKU, plan/version, money/obligation/allocation and physical movement vs reservation must remain semantically distinct. E63 is a placeholder family, not generic EAV/fact schema. No stock, cash, entitlement or authority derived from unsupported proxy. Derived summaries are reproducible; exact FK constraints, indexes, data types, transaction boundaries and source-to-fact mappings follow next stage.
+
+## Derived business views and remaining FR trace
+These are deliberately not additional authoritative entities; they derive from the concept groups and inherit current scope.
+| Requirement | Domain model realization | Verification |
+|---|---|---|
+| FR-11 | Discovery projection over E20–E29 and eligible E39–E40 availability, or scoped operational search over actual records. Search results are work/product-level, with predicates on the same eligible offer/SKU. | No mismatched size/price/availability, stale response cannot replace latest query; authoritative checkout revalidates. |
+| FR-27 | Action queue projection over E03,E07,E11–E19,E28,E31–E36,E40–E50,E55–E56. Action is derived from current lifecycle, ownership and effective authority, not a second independent status. | Eligible routine digital fulfillment automatic; pending independent assessment only shown to qualified actor; closed actions do not remain pending. |
+| FR-ME01 | Merchandise procurement uses E06,E09–E15,E23,E25,E39,E53–E55,E65. Compare actual stock position, expected receipts and outstanding demand with accepted supplier terms and authority; commitment type wholesale or commission. | No automatic binding order, no duplicate stock from incoming supply; valid approved rights where required. |
+| FR-PH06 | Replenishment decision derives from E39–E41, E13, E32, E54–E55 and E65; predicted demand and lead time inform proposed target and quantity, then E11–E12 creates actual procurement only after authorization. | Incoming/allocated/reserved quantities treated consistently; budget and effective terms revalidated; recommendation does not change stock. |
