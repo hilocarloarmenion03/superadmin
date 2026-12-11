@@ -19,7 +19,7 @@
 - Routine financial authority and exceptional independent assessment; no self-approval; exact thresholds and staff assignment remain open.
 - BI scope limited to genuine decisions; supplier own-work/contract analysis where permitted; consumer personal progress/history only.
 
-## Open policy register
+## Historical policy register (resolved at logical design level in v1.0; see below)
 | ID | Policy | Decision needed |
 |---|---|---|
 | P01 | Digital purchase granularity | Chapter, volume, title, bundle or permitted combinations; pricing |
@@ -40,3 +40,6 @@ No invented numeric thresholds, supplier rates, prices or contractual terms. Res
 
 ## Puksaan v0.4 refinements (proposed until finalization)
 See [review](puksaan/README.md) and [policy gates](puksaan/gaps.md). Supplier catalogs and advanced convenience features are conditional, standing authorization replaces redundant approval, accepted information is reused, and distinct facts/obligations are preserved. All five Admin roles require genuine OLAP and four analytics types, with scoped supplier measures. P10 must establish independent reviewer availability/escalation; P12 must establish qualifying engagement events, grain/aggregation, historical scope, dimensions, coverage, reconciliation, forecast evaluation and metric ownership. No open commercial policies silently adopted.
+
+## Policy resolution v1.0 — 2026-12-11
+The earlier open policy register is historical. All P01–P13 now have logical design defaults or explicit initial-release deferrals in [finalized policies](finalization/policies.md). Actual configurable values, contract/rights, customer terms, privacy/accounting/provider verification and independent reviewer staffing remain launch gates; no actual subscription price selected. [Customer OLAP and analytical contract](finalization/analytics-contract.md) specifies top/bottom ranking with customer scope, measure, period, ties, authorized lookup and no public or supplier customer leaderboard. Do not interpret policy defaults as deployed configuration or verified legal compliance.
