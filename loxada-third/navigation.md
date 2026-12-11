@@ -51,3 +51,6 @@ Start [backend architecture](backend-architecture/README.md): 12 modules, 40 com
 
 ## Current checkpoint — comprehensive frontend architecture v1.0
 Read [frontend architecture](frontend-architecture/README.md). Researched performance/loading, naming/IA, ecommerce filters, task workflows, accessibility and BI. 14 role navigation and journey proposals, 12 UX patterns, 18 component contracts, 18 frontend verification gates; all 94 FR/24 NFR referenced at family level. Destination-matching skeletons, actual route readiness and Core Web Vitals, proposed local budgets, one primary workspace, distinct site designs, U01 and AD16. Next: infrastructure/deployment and stack/reuse review, cross-layer Puksaan, isolated implementation. No actual UI, data or deployment changes.
+
+## Current checkpoint — Infrastructure and Deployment Architecture v1.0
+Read [infrastructure](infrastructure/README.md): verified four existing DB inventories (all US East, PG17.11), isolated topology and Singapore candidate, 18 infrastructure contracts, CI/CD, workers/media/security/backup/capacity/cost, 15 verification gates and all 24 NFRs. No provider plan selected or resources provisioned. Next technology stack selection and cross-layer Puksaan, repo reuse assessment and isolated vertical implementation. No production changes.
