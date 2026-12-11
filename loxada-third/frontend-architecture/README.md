@@ -25,3 +25,6 @@ Infrastructure and deployment architecture: assess existing code/repo/runtime/pr
 
 ## Infrastructure handoff
 [Infrastructure architecture v1.0](../infrastructure/README.md) defines regional compute, CDN/media, cache/connection and release/test boundaries for actual performance. Existing databases in US East; Singapore candidate to measure. No actual performance or deployment proof yet.
+
+## Cross-layer UI clarification v1.1
+[Architecture Puksaan decisions](../architecture-puksaan/decisions.md) require derived actionable queue (To do candidate, test label), no duplicated task/record or separate page solely for entity; scope-aware classroom gate separate from business login, server data access without needless internal HTTP loopback. No changes to U01 or destination-specific loading. Actual usability tests pending.
