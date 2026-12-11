@@ -63,3 +63,6 @@ Read [cross-layer review](architecture-puksaan/README.md), then [controlling dec
 
 ## Current checkpoint — Existing Implementation and Reuse Audit v1.0
 [Reuse audit and Singapore migration plan](reuse-audit/README.md): four legacy main trees and Third starter inspected, 30 reuse decisions, 8 region gates. All four existing Supabase orgs Free and databases US East; aggregate 101.23 MB, 70 auth accounts, 38 object records, 16 active cron jobs. Recommend fresh isolated Third Singapore DB first if free slot verified; legacy migration separately authorized, no in-place region switch. Next isolated runtime setup and actual vertical implementation. No production changes.
+
+## Current checkpoint — clean-room HQ v3
+User directed independent clean-room code, no copying previous implementations. New [HQ repository](https://github.com/hilocarloarmenion03/superadminv3) main cleaned (commit 1865a951cf3d4947a7b8d1cf92587e3a84402a76); separate superadminv3DB in Singapore verified. Original `superadmin/third/loxada-third` remains authoritative planning documentation. Three department deployments forthcoming. No new business features/schema/data. Reconcile separate deployment/database topology with earlier monorepo/single-DB assumption before implementation, preserve department scope and genuine DW/BI. Zero-cost constraint remains.
