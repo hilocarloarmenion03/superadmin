@@ -2,6 +2,7 @@
 2026-12-11 | Planning baseline.
 
 ## Established direction (user-confirmed or longstanding project requirements)
+- 2026-12-11: user confirmed subject is Data Warehousing/BI; OLAP cubes and analytics are especially important. Treat DW, multidimensional OLAP and four analytics types as first-class business requirements for legitimate analytical roles. See [BI consolidation](consolidation/BI.md). Physical warehouse/operational topology and metric policies remain open.
 - Fully map CBP first; BPO based on CBP; conceptual information requirements may emerge in parallel, physical schema after business validation. Plan first, assess what existing implementation deserves reuse later. No blind carryover.
 - Four systems and 14 account types. Headquarters Executive and Technical Administrator; MangaLightNovel Admin/Author/Publisher/Reader; Anime Admin/Licensor/Production Contractor/Subscriber; Merchandise Admin/Wholesale Supplier/Commission Supplier/Buyer.
 - Anime production contractor receives order and supplies completed anime; internal production is abstracted. Executive may initiate anime adaptation based on MangaLightNovel success; Anime Admin executes acquisition. Same abstraction proposed and adopted as planning baseline for Commission Supplier.
