@@ -39,3 +39,6 @@ Read [academic-scope.md](academic-scope.md) before data architecture. Maps all 1
 
 ## Current checkpoint — data architecture v1.0
 Start with [data architecture](data-architecture/README.md). Logical normalized OLTP relations and constraints, 24 dimension and 42 candidate fact-grain designs, 21 source mapping groups, 11 ROLAP subject models, star/snowflake/galaxy ERDs and isolated SQL proof with 14 observed checks. Academic scope governs. Next: physical architecture/engine, exact DDL/permissions/transaction and event contracts, connected BI tool and vertical implementation design. No production or hosted DB changes.
+
+## Current checkpoint — physical data architecture v1.0
+Read [physical data architecture](physical-data/README.md), especially [authenticity and clean UI](physical-data/authenticity.md). PostgreSQL 17-compatible blueprint (PD01–16), partial retail/warehouse DDL starter and PV01–15 verification gates. User explicitly requires no developer/demo notes in ordinary UI and authentic linked business histories generated via valid operations, with fictional academic data isolated and documented separately. Existing HQ project PostgreSQL 17.11 read-only inventory verified; no isolated project provisioned or PostgreSQL DDL applied. Next: isolated physical implementation and backend/application design, vertical SQL/ETL/OLAP proof. No production changes.
