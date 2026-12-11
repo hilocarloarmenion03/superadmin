@@ -45,3 +45,6 @@ Example: Author account eligibility is a real Admin/Author responsibility in CBP
 
 ## Technology stack checkpoint
 [Technology Stack Selection v1.0](technology-stack/README.md) is controlling for zero-cost/Singapore decisions, selected component families, free-hosted and local execution profiles, and acceptance gates. Earlier paid infrastructure candidates are superseded for Third. Actual package/runtime and provider validation pending.
+
+## Cross-layer review checkpoint
+[Architecture Puksaan v1.1](architecture-puksaan/README.md) and its [decisions](architecture-puksaan/decisions.md) control technical clarifications where earlier illustrative examples conflict. Business policies and 94 FR/24 NFR remain normative; actual implementation and runtime validation pending.
