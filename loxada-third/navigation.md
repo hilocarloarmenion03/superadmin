@@ -33,3 +33,6 @@ Start with [Requirements](requirements/README.md). Consolidated 94 functional re
 
 ## Current checkpoint — domain model v1.0
 Start with [domain model](domain-model/README.md). 12 logical domains, 65 concept groups/cardinalities, 30 lifecycle families, 25 invariants, all 14 role authority scopes, 20 operational-to-warehouse evidence families. SRS and policy baseline remain controlling. Next: parallel logical OLTP and dimensional data architecture, field-level source mappings and test design. No physical schema/provider choice or production changes.
+
+## Academic alignment checkpoint — supplied DW/BI course scope
+Read [academic-scope.md](academic-scope.md) before data architecture. Maps all 10 CLOs, 8 course topics and 11 proposed academic evidence gates to Loxada. Explicitly adds academic deliverables for star/snowflake/galaxy design comparison, SQL, actual ETL and cube queries, connected BI tool demonstration, scorecards, dataset provenance, insights and presentation. Prediction remains core; classification/clustering/association rules are conditional academic extensions, not mandatory production features. Next: prioritize a reproducible vertical DW/BI slice while designing parallel OLTP and dimensional architecture. Existing SRS and commercial policies unchanged; teacher-specific rubric/tool not verified.
