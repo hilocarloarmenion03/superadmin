@@ -22,3 +22,6 @@ User priorities: actual page loading time, understandable naming, optimized work
 
 ## Next
 Infrastructure and deployment architecture: assess existing code/repo/runtime/provider capabilities, costs, budgets, isolated PostgreSQL setup, workers, object/media storage, CDN/cache, security and actual BI connector. Choose stack only after Puksaan. Cross-layer architecture review, complete isolated vertical retail DW/BI implementation with actual transaction/ETL/cube and task/performance tests; expand remaining roles and flows. Visual design/token finalization and component/screen implementation follow selected stack; run actual usability and accessibility tests. No production modification, Figma design, UI implementation or test execution in this phase. The existing 14 SQLite proof checks remain separate. No full scenario semantic audit or teacher-specific rubric verified.
+
+## Infrastructure handoff
+[Infrastructure architecture v1.0](../infrastructure/README.md) defines regional compute, CDN/media, cache/connection and release/test boundaries for actual performance. Existing databases in US East; Singapore candidate to measure. No actual performance or deployment proof yet.
