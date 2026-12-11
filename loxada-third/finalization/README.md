@@ -27,3 +27,6 @@ Customer OLAP is a functional dimension/ranking capability in authorized commerc
 
 ## Warehouse integrity requirements
 The [research and consolidated warehouse controls](../warehouse-scenarios/consolidation.md) supplement this baseline with 12 controls mapped to 160 synthetic cases. These cover operational transaction integrity, temporal history, reliable ingestion, correct OLAP, scoped access and recovery. Use them in architecture and acceptance testing. No new roles or commercial policy changes; no live implementation tested.
+
+## Digital business processes supplement
+[DBP](../DBP.md) clarifies 20 digital lifecycle processes and [32 targeted cases](../digital-processes/scenarios.md), linked to M01–M17 and C01–C12. [Documentation map](../documentation-map.md) distinguishes core business, digital processes, optimization, BI, integrity and policies. BPO v1.0 commercial rules unchanged. Proposed privileged staff MFA and detailed identity/privacy launch controls require architecture and compliance validation.
