@@ -36,3 +36,6 @@ Example: Author account eligibility is a real Admin/Author responsibility in CBP
 
 ## Backend architecture checkpoint
 [Backend architecture v1.0](backend-architecture/README.md) governs application execution, modules, typed API/authorization, transactions, runtime jobs/events, integrations, BI query and test design. Frontend and infrastructure remain pending. No implemented runtime inferred.
+
+## Frontend architecture checkpoint
+[Frontend architecture v1.0](frontend-architecture/README.md) governs role-based IA/naming, task workflows, loading/rendering and performance targets, state and accessibility, media and BI interaction and test gates. Research sources recorded. Infrastructure/deployment/stack and actual visual implementation pending.
