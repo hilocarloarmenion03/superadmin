@@ -21,3 +21,6 @@ Start with [finalization/README.md](finalization/README.md), then [policies](fin
 
 ## Data warehouse scenario exploration
 Read [warehouse scenario lab](warehouse-scenarios/README.md) before transactional/dimensional schema design. 100 historical-data cases across all four systems and cross-system integration; price changes, cancellations, adjustments, SCD, source events, fact grain, time roles, ETL and correct OLAP outcomes. BPO v1.0 remains controlling; the lab supplements architecture requirements. No production changes.
+
+## Warehouse integrity consolidation checkpoint
+[Warehouse scenario lab](warehouse-scenarios/README.md) now contains 160 cases: 100 historical and 60 research-derived adversarial cases. Read [research](warehouse-scenarios/research.md), [consolidated controls](warehouse-scenarios/consolidation.md) and [traceability](warehouse-scenarios/traceability.md) before designing operational and dimensional schemas. This supplements finalized BPO v1.0, does not choose infrastructure or change production. Next: logical operational and dimensional architecture with enforceable invariants and source-to-warehouse contracts.
