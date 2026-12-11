@@ -75,3 +75,6 @@ flowchart LR
 2. Concurrently design actual dimensional fact grains, dimensions/SCD, role-playing dates, conformed bus matrix, customer ranking scope, measure definitions and star schemas. Do not create generic mixed-grain fact table from E63.
 3. Map source fields/events to fact/dimension keys, ingestion boundary, replay/correction, reconciliation, query/OLAP and analytical acceptance fixtures. Resolve instrumentation, exact role permissions, policy configuration and workload target gates.
 4. Decide physical schema and storage/provider architecture only after logical review. Plan implementation and isolated testing; production untouched. No code, schema, hosted database or deployment changes in this pass.
+
+## Academic data architecture handoff
+Read [academic-scope.md](../academic-scope.md) before designing schemas. Prioritize real star models, meaningful snowflake design/comparison, conformed fact constellation/bus matrix, SQL/ETL, functional cube and dashboard evidence, and a reproducible cross-layer demo. Do not add unnecessary production features merely to represent each syllabus topic.
