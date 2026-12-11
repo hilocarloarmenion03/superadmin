@@ -24,3 +24,6 @@ Customer OLAP is a functional dimension/ranking capability in authorized commerc
 
 ## Subsequent warehouse-specific scenario exploration
 [Warehouse scenario lab](../warehouse-scenarios/README.md) adds 100 synthetic cases and expected analytical outcomes. Use for temporal, fact/dimension, lineage and ETL architecture. No change to selected commercial baseline. Cross-midnight engagement convention is proposed for validation. Prior BPO scenarios and acceptance fixtures remain intact.
+
+## Warehouse integrity requirements
+The [research and consolidated warehouse controls](../warehouse-scenarios/consolidation.md) supplement this baseline with 12 controls mapped to 160 synthetic cases. These cover operational transaction integrity, temporal history, reliable ingestion, correct OLAP, scoped access and recovery. Use them in architecture and acceptance testing. No new roles or commercial policy changes; no live implementation tested.
