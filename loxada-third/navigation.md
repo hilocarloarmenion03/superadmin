@@ -66,3 +66,6 @@ Read [cross-layer review](architecture-puksaan/README.md), then [controlling dec
 
 ## Current checkpoint — clean-room HQ v3
 User directed independent clean-room code, no copying previous implementations. New [HQ repository](https://github.com/hilocarloarmenion03/superadminv3) main cleaned (commit 1865a951cf3d4947a7b8d1cf92587e3a84402a76); separate superadminv3DB in Singapore verified. Original `superadmin/third/loxada-third` remains authoritative planning documentation. Three department deployments forthcoming. No new business features/schema/data. Reconcile separate deployment/database topology with earlier monorepo/single-DB assumption before implementation, preserve department scope and genuine DW/BI. Zero-cost constraint remains.
+
+## Current checkpoint — clean-room MangaLightNovel v3
+New [MangaLightNovel repository](https://github.com/lozadatech01/mangalightnovelv3) main cleaned (a9e369597d1505020037aa0e9a126c6975df3c16); separate mangalightnovelv3DB Singapore verified. HQ and MangaLightNovel foundation clean; Anime and Merchandise pending. No business implementation, schema/data or legacy import. Maintain clean-room and zero-cost constraint; resolve four-DB architecture before business implementation.
