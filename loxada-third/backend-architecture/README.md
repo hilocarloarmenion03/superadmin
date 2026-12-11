@@ -21,3 +21,6 @@
 
 ## Next
 Frontend/interaction architecture driven by role journeys and query/command DTOs, then infrastructure/deployment and actual provider/stack/reuse review (including existing production separation). Cross-layer What–Why Puksaan before implementation. Isolated PostgreSQL 17 setup and complete retail vertical slice, actual constraints/transaction routines/permissions/ETL/cube/dashboard and BV01–12/PV01–15/AC01–11 verification. Expand all domains, run real QA, only then populate three years and final academic evidence. No production code, schema, deployment or data changed.
+
+## Frontend handoff completed at design level
+[Frontend architecture v1.0](../frontend-architecture/README.md) derives task-specific navigation, query/command state, exact loading layouts, responsive interaction, media and BI from backend contracts. Framework, actual UI and runtime tests pending. Next: infrastructure/deployment architecture and cross-layer review.
