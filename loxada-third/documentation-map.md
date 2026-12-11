@@ -1,0 +1,18 @@
+# Loxada Third — Documentation classification and authority map
+2026-12-11 | Planning reference
+Purpose: prevent CBP and BPO becoming catch-all files. Categories overlap by traceability, not by duplicating authoritative rules. Do not migrate/delete existing historical work simply to reorganize.
+
+| Domain | Governing question | Current canonical reference |
+|---|---|---|
+| Core business | What value, responsibility and commercial outcome must exist? | [CBP](CBP.md) |
+| Digital business processes | What digital participation, identity, interaction and service lifecycle must exist? | [DBP](DBP.md), [digital scenarios](digital-processes/scenarios.md) |
+| Business process optimization | How can core and digital processes be completed correctly and with minimum unnecessary effort? | [BPO](BPO.md), [consolidation](consolidation/README.md), [Puksaan](puksaan/README.md), [finalized BPO](finalization/README.md) |
+| Business rules and policies | What commercial, authority, privacy and measurement rules govern outcomes? | [Policy baseline](finalization/policies.md), [decision register](decisions.md) |
+| Data Warehousing and BI | What facts, dimensions, measures, OLAP and four analytics capabilities support legitimate decisions? | [BI](consolidation/BI.md), [BI review](puksaan/BI-review.md), [analytical contract](finalization/analytics-contract.md) |
+| System integrity and quality | What invariants, safeguards, recovery and nonfunctional constraints must hold? | [Warehouse and integrity controls](warehouse-scenarios/consolidation.md), [research](warehouse-scenarios/research.md) |
+| Acceptance and scenarios | What outcomes must be tested? | [538 BPO cases](scenarios/README.md), [24 gates and BI fixtures](finalization/validation.md), [160 warehouse and failure cases](warehouse-scenarios/README.md), [32 digital cases](digital-processes/scenarios.md) |
+| Operational and dimensional data architecture | What entities, state, grain, keys, history and source mappings implement these contracts? | Next stage; not yet designed |
+| Application and infrastructure architecture | How are services, APIs, UI, identity, storage, integrations and operational controls implemented? | Later stage; provider selection and actual schema pending |
+| Progress and decisions | What changed, why, what is next? | [Navigation](navigation.md), [diary](diary.md), [decisions](decisions.md) |
+
+Example: Author account eligibility is a real Admin/Author responsibility in CBP; self-registration, verification and application lifecycle in DBP; draft reuse and automatic eligible activation in BPO; role checks and idempotency in controls; signup and eligibility measures in BI. Do not duplicate separate authoritative implementations or create five separate modules. Digital subscription and streaming remain core value delivery, with digital lifecycle cross-references. Technical maintenance remains HQ-TA business responsibility; retry algorithms and infrastructure design belong in controls/architecture. Policies v1.0 remain controlling; DBP adds lifecycle clarification and proposed privileged MFA, not a new commercial model. User did not specify a taxonomy name; DBP is selected as project-specific terminology. No live tests or changes.
